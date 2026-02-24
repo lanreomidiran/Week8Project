@@ -1,0 +1,10 @@
+C:\Users\HP\OneDrive\Desktop\Week8Project\Week8Project\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\HP\OneDrive\Desktop\Week8Project\Week8Project\obj\Debug\net10.0\Week8Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Desktop\Week8Project\Week8Project\obj\Debug\net10.0\Week8Project.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Desktop\Week8Project\Week8Project\obj\Debug\net10.0\Week8Project.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\Week8Project\Week8Project\obj\Debug\net10.0\Week8Project.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\Week8Project\Week8Project\obj\Debug\net10.0\Week8Project.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HP\OneDrive\Desktop\Week8Project\Week8Project\obj\Debug\net10.0\Week8Project.RazorAssemblyInfo.cache
+C:\Users\HP\OneDrive\Desktop\Week8Project\Week8Project\obj\Debug\net10.0\Week8Project.RazorAssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\Week8Project\Week8Project\obj\Debug\net10.0\Week8Project.sourcelink.json
+C:\Users\HP\OneDrive\Desktop\Week8Project\Week8Project\obj\Debug\net10.0\Week8Project.csproj.AssemblyReference.cache

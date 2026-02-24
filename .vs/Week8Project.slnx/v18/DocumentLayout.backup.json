@@ -1,12 +1,105 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\Desktop\\Week8Project\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4BC556A-FE56-F648-8D43-B46CC6D334A6}|Week8Project\\Week8Project.csproj|c:\\users\\hp\\onedrive\\desktop\\week8project\\week8project\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4BC556A-FE56-F648-8D43-B46CC6D334A6}|Week8Project\\Week8Project.csproj|solutionrelative:week8project\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4BC556A-FE56-F648-8D43-B46CC6D334A6}|Week8Project\\Week8Project.csproj|c:\\users\\hp\\onedrive\\desktop\\week8project\\week8project\\views\\enrollment\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4BC556A-FE56-F648-8D43-B46CC6D334A6}|Week8Project\\Week8Project.csproj|solutionrelative:week8project\\views\\enrollment\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4BC556A-FE56-F648-8D43-B46CC6D334A6}|Week8Project\\Week8Project.csproj|c:\\users\\hp\\onedrive\\desktop\\week8project\\week8project\\views\\enrollment\\enroll.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4BC556A-FE56-F648-8D43-B46CC6D334A6}|Week8Project\\Week8Project.csproj|solutionrelative:week8project\\views\\enrollment\\enroll.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4BC556A-FE56-F648-8D43-B46CC6D334A6}|Week8Project\\Week8Project.csproj|c:\\users\\hp\\onedrive\\desktop\\week8project\\week8project\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4BC556A-FE56-F648-8D43-B46CC6D334A6}|Week8Project\\Week8Project.csproj|solutionrelative:week8project\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4BC556A-FE56-F648-8D43-B46CC6D334A6}|Week8Project\\Week8Project.csproj|c:\\users\\hp\\onedrive\\desktop\\week8project\\week8project\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4BC556A-FE56-F648-8D43-B46CC6D334A6}|Week8Project\\Week8Project.csproj|solutionrelative:week8project\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Week8Project\\Week8Project\\Views\\Enrollment\\List.cshtml",
+              "RelativeDocumentMoniker": "Week8Project\\Views\\Enrollment\\List.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Week8Project\\Week8Project\\Views\\Enrollment\\List.cshtml*",
+              "RelativeToolTip": "Week8Project\\Views\\Enrollment\\List.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-22T15:02:53.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Week8Project\\Week8Project\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Week8Project\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Week8Project\\Week8Project\\Models\\Student.cs",
+              "RelativeToolTip": "Week8Project\\Models\\Student.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAD4vxMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T12:31:32.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EnrollmentController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Week8Project\\Week8Project\\Controllers\\EnrollmentController.cs",
+              "RelativeDocumentMoniker": "Week8Project\\Controllers\\EnrollmentController.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Week8Project\\Week8Project\\Controllers\\EnrollmentController.cs",
+              "RelativeToolTip": "Week8Project\\Controllers\\EnrollmentController.cs",
+              "ViewState": "AgIAABEAAAAAAIA/yjcowAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T14:03:01.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Enroll.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Week8Project\\Week8Project\\Views\\Enrollment\\Enroll.cshtml",
+              "RelativeDocumentMoniker": "Week8Project\\Views\\Enrollment\\Enroll.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Week8Project\\Week8Project\\Views\\Enrollment\\Enroll.cshtml*",
+              "RelativeToolTip": "Week8Project\\Views\\Enrollment\\Enroll.cshtml*",
+              "ViewState": "AgIAAA4AAAAAAAAAUFUVwCYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-21T17:07:55.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Week8Project\\Week8Project\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Week8Project\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Week8Project\\Week8Project\\Data\\ApplicationDbContext.cs*",
+              "RelativeToolTip": "Week8Project\\Data\\ApplicationDbContext.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T09:57:02.818Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
